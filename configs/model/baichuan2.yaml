@@ -1,0 +1,3 @@
+name: "baichuan2-base"
+type: "baichuan2-base"
+path: "${paths.model_root_external}/Baichuan2-7B-Base/"

@@ -1,0 +1,14 @@
+/configs/local/
+/data/*
+/outputs/*
+
+
+!/data/.gitkeep
+!/outputs/.gitkeep
+.vscode/launch.json
+
+**/__pycache__/
+
+/scripts/debug/
+/src/openfedllm/
+# /src/fedlegal/

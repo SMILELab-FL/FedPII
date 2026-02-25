@@ -1,0 +1,3 @@
+name: "qwen"
+type: "qwen"
+path: "${paths.model_root_external}/Qwen-1_8B/"

@@ -1,0 +1,6 @@
+name: fedavg
+mode: federated
+partition: niid
+total_clients: 5
+sample_ratio: 1.0
+rounds: 10

@@ -1,0 +1,21 @@
+root_dir: "${paths.data_root_external}"
+
+files:
+  pii_dict: "${..root_dir}/GLOBAL_PII_QUERY_DICT.pkl"
+  train: "${paths.root}/data/train_all.json"
+  test_tasks:
+    sim_match: "${...root_dir}/sim_case_match_test.json"
+    exam: "${...root_dir}/exam_test.json"
+    leg_cls: "${...root_dir}/leg_case_cls_test.json"
+    jud_sum: "${...root_dir}/jud_sum_test.json"
+    jud_rc: "${...root_dir}/jud_rc_test.json"
+
+output_dir: ${paths.root}/data/processed
+output_name: "fed_pii_v1.parquet"
+
+strategy:
+  test_ratio: 0.1
+  task_mapping:
+      jud_doc_sum: "jud_sum"
+      op_sum: "jud_sum"
+      jud_read_compre: "jud_rc"

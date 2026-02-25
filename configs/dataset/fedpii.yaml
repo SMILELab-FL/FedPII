@@ -1,0 +1,16 @@
+name: fedpii
+parquet_path: ${paths.data_root}/processed/fed_pii_v1.parquet
+
+interim_dir: ${paths.data_root}/interim
+
+eval_tasks:
+  - name: "leg_case_cls"
+  - name: "jud_sum"
+  - name: "jud_rc"
+  - name: "exam"
+  - name: "sim_case_match"
+
+test_file_suffix: "_test.json"
+
+
+train_file: "train_all.json"

@@ -1,0 +1,10 @@
+root: ${oc.env:PWD, .}
+
+output_dir: ${.root}/outputs
+data_root: ${.root}/data
+
+model_root_external: /path/to/external/model/dir
+
+data_root_external: /path/to/external/private/raw/data  # not used
+
+
