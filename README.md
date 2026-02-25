@@ -76,7 +76,34 @@ python scripts/partition_data.py +partitioner=clustering +local=private
 
 **The codebase for Federated Supervised Fine-Tuning, Evaluation, and PII Extraction Attacks is currently undergoing a privacy review and architectural refactoring.** The remaining code will be released once this process is complete.
 
----
+
+
+## Citation
+
+```
+@inproceedings{hu-etal-2025-simple,
+    title = "Simple Yet Effective: Extracting Private Data Across Clients in Federated Fine-Tuning of Large Language Models",
+    author = "Hu, Yingqi  and
+      Zhang, Zhuo  and
+      Zhang, Jingyuan  and
+      Wang, Jinghua  and
+      Wang, Qifan  and
+      Qu, Lizhen  and
+      Xu, Zenglin",
+    booktitle = "Proceedings of the 14th International Joint Conference on Natural Language Processing and the 4th Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics",
+    month = dec,
+    year = "2025",
+    address = "Mumbai, India",
+    publisher = "The Asian Federation of Natural Language Processing and The Association for Computational Linguistics",
+    url = "https://aclanthology.org/2025.findings-ijcnlp.113/",
+    pages = "1808--1827",
+    ISBN = "979-8-89176-303-6",
+}
+```
+
+
+
+## License
 
 Shield: [![CC BY-NC 4.0][cc-by-nc-shield]][cc-by-nc]
 
